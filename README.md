@@ -5,15 +5,34 @@ Junior Back-end Developer
 
 ## 🛠️ Tech Stack
 
-🔹 **Back-end:** <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet" height="42" align="middle" alt="Java, Spring, C#, .NET" />
-
-🔹 **Front-end:** <img src="https://skillicons.dev/icons?i=js,ts,vue,react" height="42" align="middle" alt="JavaScript, TypeScript, Vue.js, React" />
-
-🔹 **Containerization:** <img src="https://skillicons.dev/icons?i=docker,kubernetes" height="42" align="middle" alt="Docker, Kubernetes" />
-
-🔹 **Cloud:** <img src="https://skillicons.dev/icons?i=azure" height="42" align="middle" alt="Azure" />
-
-🔹 **Database:** <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" height="42" align="middle" alt="MySQL, PostgreSQL, MongoDB" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="42" align="middle" alt="Microsoft SQL Server" />
+<div align="center">
+<table>
+  <tr>
+    <td align="right" width="140"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,cs,py,js,ts&theme=dark" alt="Java, C#, Python, JavaScript, TypeScript" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Back-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,dotnet&theme=dark" alt="Spring, .NET" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Front-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=vue,react&theme=dark" alt="Vue.js, React" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="MySQL, PostgreSQL, MongoDB" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="Microsoft SQL Server" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>DevOps &amp; Cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,kubernetes,azure&theme=dark" alt="Docker, Kubernetes, Azure" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>AI agents</b></td>
+    <td><img src="img/ai-agents.svg" height="48" alt="Claude Code, Codex, Cursor, GitHub Copilot" /></td>
+  </tr>
+</table>
+</div>
 
 ## 📜 Certifications
 

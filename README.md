@@ -27,16 +27,24 @@ Junior Back-end Developer
     <td align="right"><b>DevOps &amp; Cloud</b></td>
     <td><img src="https://skillicons.dev/icons?i=docker,kubernetes,azure&theme=dark" alt="Docker, Kubernetes, Azure" /></td>
   </tr>
-  <tr>
-    <td align="right"><b>AI agents</b></td>
-    <td><img src="img/ai-agents.svg" height="48" alt="Claude Code, Codex, Cursor, GitHub Copilot" /></td>
-  </tr>
 </table>
 </div>
 
 ## 📜 Certifications
 
-- 🏆 Azure Fundamentals (AZ-900)
+<table>
+  <tr>
+    <td width="120" align="center" valign="middle">
+      <a href="https://learn.microsoft.com/en-us/users/kamilmatusz-6173/credentials/84ab5830d1b8a97e"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" width="100" alt="Microsoft Certified: Azure Fundamentals badge" /></a>
+    </td>
+    <td valign="middle">
+      <b>Microsoft Certified: Azure Fundamentals</b> (AZ-900)<br>
+      <sub>Issued by Microsoft · November 2023</sub>
+      <p>Cloud concepts · Azure architecture and services · Azure management and governance</p>
+      <a href="https://learn.microsoft.com/en-us/users/kamilmatusz-6173/credentials/84ab5830d1b8a97e"><img src="https://img.shields.io/badge/Verify%20credential-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Verify credential" /></a>
+    </td>
+  </tr>
+</table>
 
 ## 🤖 AI & Automation
 
@@ -44,38 +52,72 @@ Coding conventions, security checks and workflow helpers that I package as agent
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
+    <td width="50%" valign="top">
       <h3>🧠 Agent Skills</h3>
-      <img src="https://img.shields.io/badge/skills-9-D97757" alt="9 skills" />
-      <img src="https://img.shields.io/badge/agents-Claude%20Code%20·%20Cursor%20·%20Codex-14171D" alt="Claude Code, Cursor, Codex" />
-      <img src="https://img.shields.io/badge/format-SKILL.md-3776AB" alt="SKILL.md" />
-      <p align="left">Portable <code>SKILL.md</code> skills for any agent that reads the format. Install once, reuse everywhere.</p>
-      <p align="left">
-        <b>☕ Java / Spring</b> - <code>given-when-then-tests</code> <code>prefer-final-variables</code> <code>gateway-mapping-check</code><br>
-        <b>🔒 Security</b> - <code>dependency-check</code> <code>skill-audit</code><br>
-        <b>🧩 Agent context</b> - <code>context-budget</code> <code>no-em-dash</code><br>
-        <b>🔀 Git</b> - <code>git-commit-push</code><br>
-        <b>📚 Knowledge</b> - <code>brain-wiki</code>
+      <a href="https://github.com/Kamil-Matusz/skills"><code>Kamil-Matusz/skills</code></a>
+      <p>
+        <img src="https://img.shields.io/github/directory-file-count/Kamil-Matusz/skills/skills?type=dir&label=skills&color=D97757" alt="Skills count" />
+        <img src="https://img.shields.io/badge/agents-Claude%20Code%20·%20Cursor%20·%20Codex-14171D" alt="Claude Code, Cursor, Codex" />
       </p>
-      <pre align="left">npx skills add Kamil-Matusz/skills --list</pre>
+      <p>Portable <code>SKILL.md</code> skills for any agent that reads the format. Install one, several or all of them once and reuse them in every project.</p>
+      <pre>npx skills add Kamil-Matusz/skills --list</pre>
       <a href="https://github.com/Kamil-Matusz/skills"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
     </td>
-    <td width="50%" valign="top" align="center">
+    <td width="50%" valign="top">
       <h3>🔌 Claude Code Plugins</h3>
-      <img src="https://img.shields.io/badge/plugins-3-D97757" alt="3 plugins" />
-      <img src="https://img.shields.io/badge/skills-4-14171D" alt="4 skills" />
-      <img src="https://img.shields.io/badge/Claude%20Code-marketplace-D97757?logo=claude&logoColor=white" alt="Claude Code marketplace" />
-      <p align="left">Personal plugin marketplace: skills grouped into plugins by technology, installed and versioned with <code>/plugin</code>.</p>
-      <p align="left">
-        <b>🌱 spring</b> - BDD-style <code>//given</code> <code>//when</code> <code>//then</code> tests, <code>final</code> where it is safe for Hibernate, Jackson and Spring proxies<br>
-        <b>⚛️ react</b> - 70 React and Next.js performance rules from Vercel Engineering, prioritized by impact<br>
-        <b>🔒 security</b> - <code>skill-audit</code> before installing anything into the agent toolchain
+      <a href="https://github.com/Kamil-Matusz/claude-skills"><code>Kamil-Matusz/claude-skills</code></a>
+      <p>
+        <img src="https://img.shields.io/github/directory-file-count/Kamil-Matusz/claude-skills/plugins?type=dir&label=plugins&color=D97757" alt="Plugins count" />
+        <img src="https://img.shields.io/badge/Claude%20Code-marketplace-14171D?logo=claude&logoColor=D97757" alt="Claude Code marketplace" />
       </p>
-      <pre align="left">/plugin marketplace add Kamil-Matusz/claude-skills</pre>
+      <p>Personal plugin marketplace: skills grouped into plugins by technology (<code>spring</code>, <code>react</code>, <code>security</code>), installed and versioned with <code>/plugin</code>.</p>
+      <pre>/plugin marketplace add Kamil-Matusz/claude-skills</pre>
       <a href="https://github.com/Kamil-Matusz/claude-skills"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
     </td>
   </tr>
 </table>
+
+**Highlights**
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🛡️ dependency-check</h3>
+      <p>Before a PyPI or npm package is added, checks that it exists, how old it is, its release history and install scripts. Stops slopsquatting: installing a package the AI made up.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔍 skill-audit</h3>
+      <p>Audits a third-party skill, plugin or MCP server before it is installed: hidden instructions, network calls, secret reads, obfuscation, persistence.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🗺️ gateway-mapping-check</h3>
+      <p>Verifies that every Spring controller endpoint has a matching <code>apiGateway</code> mapping in the Helm <code>values.yaml</code>, so no route ships unreachable.</p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>All skills</b></summary>
+<br>
+
+| Skill | What it does | Install via |
+| --- | --- | --- |
+| `given-when-then-tests` | Structures Java tests with `//given` / `//when` / `//then` sections | npx · `spring` plugin |
+| `prefer-final-variables` | Marks Java variables `final` where it is safe for Hibernate, Jackson and Spring proxies | npx · `spring` plugin |
+| `gateway-mapping-check` | Spring controller endpoints vs Helm `apiGateway` mappings | npx |
+| `dependency-check` | Slopsquatting and typosquatting guard for PyPI and npm | npx |
+| `skill-audit` | Security audit of third-party skills, plugins and MCP servers | npx · `security` plugin |
+| `context-budget` | Token cost of `AGENTS.md`, `CLAUDE.md` and skill descriptions at startup | npx |
+| `no-em-dash` | Plain hyphens instead of em and en dashes in written output | npx |
+| `git-commit-push` | Stage, commit and push, only when invoked as `/git-commit-push` | npx |
+| `brain-wiki` | Obsidian vault maintained as an LLM Wiki | npx |
+| `vercel-react-best-practices` | 70 React and Next.js performance rules, curated from Vercel Engineering (MIT) | `react` plugin |
+
+</details>
+
+**Agents I work with daily**
+
+<img src="img/ai-agents.svg" height="48" alt="Claude Code, Codex, Cursor, GitHub Copilot" />
 
 ## 🚀 Selected Work
 

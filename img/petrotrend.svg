@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="PetroTrend: Fuel prices at a glance, styled like a station pylon">
+  <defs>
+    <linearGradient id="pt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <radialGradient id="pt-glow" cx="0.78" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pt-dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#30363d"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#pt-bg)"/>
+  <rect width="1280" height="640" fill="url(#pt-dots)" opacity="0.6"/>
+  <rect width="1280" height="640" fill="url(#pt-glow)"/>
+  <rect x="80" y="110" width="64" height="8" rx="4" fill="#f59e0b"/>
+  <text x="80" y="170" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="5" fill="#f59e0b">FUEL PRICE TRACKER</text>
+  <text x="80" y="290" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="104" font-weight="700" fill="#f0f6fc">PetroTrend</text>
+  <text x="80" y="380" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" fill="#8b949e">Fuel prices at a glance,</text>
+  <text x="80" y="432" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" fill="#8b949e">styled like a station pylon</text>
+  <g>
+    <rect x="985" y="560" width="50" height="68" fill="#30363d"/>
+    <rect x="806" y="60" width="388" height="510" rx="26" fill="#0b0f14" stroke="#30363d" stroke-width="3"/>
+    <rect x="806" y="60" width="388" height="84" rx="26" fill="#f59e0b"/>
+    <rect x="806" y="110" width="388" height="34" fill="#f59e0b"/>
+    <text x="1000" y="118" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="4" fill="#0b0f14">PETROTREND</text>
+    <rect x="830" y="170" width="120" height="70" rx="10" fill="#3b3f46"/>
+    <text x="890" y="217" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">ON</text>
+    <rect x="964" y="170" width="160" height="70" rx="10" fill="#05070a" stroke="#21262d"/>
+    <text x="1044" y="220" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="44" font-weight="700" fill="#f59e0b">6.49</text>
+    <path d="M1138 194 l14 22 l14 -22 z" fill="#f85149"/>
+    <rect x="830" y="262" width="120" height="70" rx="10" fill="#1f8a3b"/>
+    <text x="890" y="309" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">PB95</text>
+    <rect x="964" y="262" width="160" height="70" rx="10" fill="#05070a" stroke="#21262d"/>
+    <text x="1044" y="312" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="44" font-weight="700" fill="#f59e0b">6.19</text>
+    <path d="M1138 308 l14 -22 l14 22 z" fill="#3fb950"/>
+    <rect x="830" y="354" width="120" height="70" rx="10" fill="#0f5f2a"/>
+    <text x="890" y="401" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">PB98</text>
+    <rect x="964" y="354" width="160" height="70" rx="10" fill="#05070a" stroke="#21262d"/>
+    <text x="1044" y="404" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="44" font-weight="700" fill="#f59e0b">6.89</text>
+    <path d="M1138 400 l14 -22 l14 22 z" fill="#3fb950"/>
+    <rect x="830" y="446" width="120" height="70" rx="10" fill="#1f6feb"/>
+    <text x="890" y="493" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">LPG</text>
+    <rect x="964" y="446" width="160" height="70" rx="10" fill="#05070a" stroke="#21262d"/>
+    <text x="1044" y="496" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="44" font-weight="700" fill="#f59e0b">2.99</text>
+    <path d="M1138 470 l14 22 l14 -22 z" fill="#f85149"/>
+  </g>
+  <rect x="0" y="628" width="1280" height="12" fill="#f59e0b"/>
+</svg>

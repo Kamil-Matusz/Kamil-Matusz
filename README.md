@@ -123,12 +123,24 @@ Coding conventions, security checks and workflow helpers that I package as agent
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Kamil-Matusz/PetroTrend"><img src="https://opengraph.githubassets.com/1/Kamil-Matusz/PetroTrend" alt="PetroTrend project banner" width="100%" /></a><br><a href="https://mango-desert-058d15b03.5.azurestaticapps.net/notowania">Live demo</a> · <a href="https://github.com/Kamil-Matusz/PetroTrend">Code</a> · <sub>Spring Boot, React, MongoDB, Azure</sub></td>
-    <td width="50%"><a href="https://github.com/Kamil-Matusz/stock-alert-bot"><img src="https://opengraph.githubassets.com/1/Kamil-Matusz/stock-alert-bot" alt="Stock Alert Bot project banner" width="100%" /></a><br><a href="https://kamil-matusz.github.io/stock-alert-bot/">Live demo</a> · <a href="https://github.com/Kamil-Matusz/stock-alert-bot">Code</a> · <sub>React, Supabase, GitHub Actions, Telegram</sub></td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Kamil-Matusz/PetroTrend"><img src="img/petrotrend.svg" alt="PetroTrend project banner" width="100%" /></a>
+      <br><sub>Spring Boot · React · MongoDB · Azure</sub><br><br>
+      <a href="https://mango-desert-058d15b03.5.azurestaticapps.net/notowania"><img src="https://img.shields.io/badge/Live%20demo-2EA043?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo" /></a>
+      <a href="https://github.com/Kamil-Matusz/PetroTrend"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Kamil-Matusz/CertiBlock"><img src="img/certiblock.svg" alt="CertiBlock project banner" width="100%" /></a>
+      <br><sub>.NET · React · Ethereum · Polygon</sub><br><br>
+      <a href="https://github.com/Kamil-Matusz/CertiBlock"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+    </td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/Kamil-Matusz/CertiBlock"><img src="https://opengraph.githubassets.com/1/Kamil-Matusz/CertiBlock" alt="CertiBlock project banner" width="100%" /></a><br><a href="https://github.com/Kamil-Matusz/CertiBlock">Code</a> · <sub>.NET, React, Ethereum, Polygon</sub></td>
-    <td width="50%"><a href="https://github.com/Kamil-Matusz/CleanArchitecture"><img src="https://opengraph.githubassets.com/1/Kamil-Matusz/CleanArchitecture" alt="Clean Architecture project banner" width="100%" /></a><br><a href="https://github.com/Kamil-Matusz/CleanArchitecture">Code</a> · <sub>ASP.NET Core, DDD, CQRS</sub></td>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Kamil-Matusz/CleanArchitecture"><img src="img/clean-architecture.svg" alt="Clean Architecture project banner" width="50%" /></a>
+      <br><sub>ASP.NET Core · DDD · CQRS</sub><br><br>
+      <a href="https://github.com/Kamil-Matusz/CleanArchitecture"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+    </td>
   </tr>
 </table>
 

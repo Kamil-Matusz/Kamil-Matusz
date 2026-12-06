@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="CertiBlock: Digital certificates on Ethereum and Polygon">
+  <defs>
+    <linearGradient id="cb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <radialGradient id="cb-glow" cx="0.78" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8247e5" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8247e5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cb-dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#30363d"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#cb-bg)"/>
+  <rect width="1280" height="640" fill="url(#cb-dots)" opacity="0.6"/>
+  <rect width="1280" height="640" fill="url(#cb-glow)"/>
+  <rect x="80" y="110" width="64" height="8" rx="4" fill="#8247e5"/>
+  <text x="80" y="170" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="5" fill="#8247e5">BLOCKCHAIN RESEARCH</text>
+  <text x="80" y="290" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="104" font-weight="700" fill="#f0f6fc">CertiBlock</text>
+  <text x="80" y="380" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" fill="#8b949e">Digital certificates on</text>
+  <text x="80" y="432" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" fill="#8b949e">Ethereum and Polygon</text>
+  <g>
+    <line x1="890" y1="530" x2="950" y2="530" stroke="#8b949e" stroke-width="5" stroke-dasharray="10 8"/>
+    <line x1="1050" y1="530" x2="1110" y2="530" stroke="#8b949e" stroke-width="5" stroke-dasharray="10 8"/>
+    <line x1="1000" y1="440" x2="1000" y2="480" stroke="#8247e5" stroke-width="5"/>
+    <rect x="790" y="480" width="100" height="100" rx="18" fill="#627eea" fill-opacity="0.18" stroke="#627eea" stroke-width="4"/>
+    <text x="840" y="540" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="24" font-weight="700" fill="#e6edf3">#1041</text>
+    <rect x="950" y="480" width="100" height="100" rx="18" fill="#8247e5" fill-opacity="0.18" stroke="#8247e5" stroke-width="4"/>
+    <text x="1000" y="540" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="24" font-weight="700" fill="#e6edf3">#1042</text>
+    <rect x="1110" y="480" width="100" height="100" rx="18" fill="#627eea" fill-opacity="0.18" stroke="#627eea" stroke-width="4"/>
+    <text x="1160" y="540" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="24" font-weight="700" fill="#e6edf3">#1043</text>
+    <rect x="850" y="60" width="300" height="380" rx="20" fill="#f0f6fc"/>
+    <rect x="870" y="80" width="260" height="340" rx="12" fill="none" stroke="#8247e5" stroke-width="3"/>
+    <text x="1000" y="140" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="4" fill="#0d1117">CERTIFICATE</text>
+    <rect x="910" y="170" width="180" height="12" rx="6" fill="#8b949e"/>
+    <rect x="930" y="200" width="140" height="12" rx="6" fill="#c9d1d9"/>
+    <rect x="910" y="240" width="180" height="10" rx="5" fill="#d0d7de"/>
+    <rect x="910" y="264" width="160" height="10" rx="5" fill="#d0d7de"/>
+    <rect x="910" y="288" width="170" height="10" rx="5" fill="#d0d7de"/>
+    <circle cx="1080" cy="370" r="46" fill="#8247e5"/>
+    <circle cx="1080" cy="370" r="36" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="3"/>
+    <path d="M1061 371 l13 13 l25 -27" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="0" y="628" width="1280" height="12" fill="#8247e5"/>
+</svg>

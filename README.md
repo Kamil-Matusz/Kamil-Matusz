@@ -182,6 +182,12 @@ Coding conventions, security checks and workflow helpers that I package as agent
 
 </details>
 
+## 🌐 Socials
+
+<div align="center">
+  <a href="https://kamil-matusz.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-kamil--matusz.github.io-D97757?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=14171D" alt="Portfolio: kamil-matusz.github.io" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/kamil-matusz/"><img src="https://img.shields.io/badge/LinkedIn-kamil--matusz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=14171D" alt="LinkedIn: kamil-matusz" /></a>&nbsp;&nbsp;<a href="mailto:matuszkamil076@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=14171D" alt="Email: get in touch" /></a>
+</div>
+
 ## 📊 My profile stats
 
 <div align="center">
@@ -194,16 +200,5 @@ Coding conventions, security checks and workflow helpers that I package as agent
   <a href="https://github.com/Kamil-Matusz">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kamil-Matusz&theme=slateorange" alt="GitHub stats" />
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kamil-Matusz&theme=slateorange" alt="Most commit language" />
-  </a>
-</div>
-
-## 🌐 Socials
-
-<div>
-  <a href="https://www.linkedin.com/in/kamil-matusz/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:matuszkamil076@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </div>

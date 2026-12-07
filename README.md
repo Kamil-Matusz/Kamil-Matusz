@@ -185,7 +185,7 @@ Coding conventions, security checks and workflow helpers that I package as agent
 ## 🌐 Socials
 
 <div align="center">
-  <a href="https://kamil-matusz.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-kamil--matusz.github.io-D97757?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=14171D" alt="Portfolio: kamil-matusz.github.io" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/kamil-matusz/"><img src="https://img.shields.io/badge/LinkedIn-kamil--matusz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=14171D" alt="LinkedIn: kamil-matusz" /></a>&nbsp;&nbsp;<a href="mailto:matuszkamil076@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=14171D" alt="Email: get in touch" /></a>
+  <a href="https://kamil-matusz.github.io/Portfolio/"><img src="img/social-portfolio.svg" height="60" alt="Portfolio: kamil-matusz.github.io" /></a>&nbsp;<a href="https://www.linkedin.com/in/kamil-matusz/"><img src="img/social-linkedin.svg" height="60" alt="LinkedIn: kamil-matusz" /></a>&nbsp;<a href="mailto:matuszkamil076@gmail.com"><img src="img/social-email.svg" height="60" alt="Email: matuszkamil076@gmail.com" /></a>
 </div>
 
 ## 📊 My profile stats

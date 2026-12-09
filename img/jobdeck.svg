@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="JobDeck: job application tracker with a Kanban of recruitment stages and CVs on your own Google Drive">
+  <defs>
+    <linearGradient id="jd-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <radialGradient id="jd-glow" cx="0.78" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="jd-dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#30363d"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#jd-bg)"/>
+  <rect width="1280" height="640" fill="url(#jd-dots)" opacity="0.6"/>
+  <rect width="1280" height="640" fill="url(#jd-glow)"/>
+  <rect x="80" y="110" width="64" height="8" rx="4" fill="#14b8a6"/>
+  <text x="80" y="170" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="5" fill="#14b8a6">JOB APPLICATION TRACKER</text>
+  <text x="80" y="290" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="104" font-weight="700" fill="#f0f6fc">JobDeck</text>
+  <text x="80" y="380" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" fill="#8b949e">Recruitment stages on a Kanban,</text>
+  <text x="80" y="432" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" fill="#8b949e">CVs on your own Google Drive</text>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="788" y="152" font-size="22" font-weight="600" fill="#e6edf3">Applied</text>
+    <text x="940" y="152" font-size="22" font-weight="600" fill="#e6edf3">Interview</text>
+    <text x="1092" y="152" font-size="22" font-weight="600" fill="#e6edf3">Offer</text>
+    <rect x="772" y="172" width="136" height="340" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+    <rect x="924" y="172" width="136" height="340" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+    <rect x="1076" y="172" width="136" height="340" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+    <g fill="#21262d" stroke="#30363d" stroke-width="2">
+      <rect x="784" y="186" width="112" height="72" rx="10"/>
+      <rect x="784" y="270" width="112" height="72" rx="10"/>
+      <rect x="784" y="354" width="112" height="72" rx="10"/>
+      <rect x="936" y="186" width="112" height="72" rx="10"/>
+      <rect x="1088" y="186" width="112" height="72" rx="10"/>
+    </g>
+    <g fill="#484f58">
+      <rect x="798" y="204" width="72" height="10" rx="5"/>
+      <rect x="798" y="226" width="48" height="10" rx="5"/>
+      <rect x="798" y="288" width="64" height="10" rx="5"/>
+      <rect x="798" y="310" width="80" height="10" rx="5"/>
+      <rect x="798" y="372" width="76" height="10" rx="5"/>
+      <rect x="798" y="394" width="40" height="10" rx="5"/>
+      <rect x="950" y="204" width="80" height="10" rx="5"/>
+      <rect x="950" y="226" width="56" height="10" rx="5"/>
+      <rect x="1102" y="204" width="68" height="10" rx="5"/>
+      <rect x="1102" y="226" width="52" height="10" rx="5"/>
+    </g>
+    <rect x="936" y="270" width="112" height="72" rx="10" fill="none" stroke="#14b8a6" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="8 6"/>
+    <g transform="rotate(-6 1000 330)">
+      <rect x="944" y="296" width="112" height="72" rx="10" fill="#0f766e" stroke="#2dd4bf" stroke-width="2"/>
+      <rect x="958" y="314" width="76" height="10" rx="5" fill="#ccfbf1"/>
+      <rect x="958" y="336" width="50" height="10" rx="5" fill="#5eead4"/>
+    </g>
+    <rect x="772" y="532" width="440" height="56" rx="14" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-opacity="0.5" stroke-width="2"/>
+    <text x="992" y="568" text-anchor="middle" font-size="22" font-weight="600" fill="#5eead4">CV.pdf · Google Drive</text>
+  </g>
+  <rect x="0" y="628" width="1280" height="12" fill="#14b8a6"/>
+</svg>

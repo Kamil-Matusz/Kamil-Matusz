@@ -136,8 +136,13 @@ Coding conventions, security checks and workflow helpers that I package as agent
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/Kamil-Matusz/CleanArchitecture"><img src="img/clean-architecture.svg" alt="Clean Architecture project banner" width="50%" /></a>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Kamil-Matusz/JobDeck"><img src="img/jobdeck.svg" alt="JobDeck project banner" width="100%" /></a>
+      <br><sub>FastAPI · React · PostgreSQL · Google Drive</sub><br><br>
+      <a href="https://github.com/Kamil-Matusz/JobDeck"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Kamil-Matusz/CleanArchitecture"><img src="img/clean-architecture.svg" alt="Clean Architecture project banner" width="100%" /></a>
       <br><sub>ASP.NET Core · DDD · CQRS</sub><br><br>
       <a href="https://github.com/Kamil-Matusz/CleanArchitecture"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
     </td>
@@ -152,6 +157,7 @@ Coding conventions, security checks and workflow helpers that I package as agent
 
 | Project | Year | What it is | Stack | Links |
 | --- | --- | --- | --- | --- |
+| **JobDeck** | 2026 | Private job application tracker: recruitment stages on a Kanban, CVs on your own Google Drive | Python, FastAPI, PostgreSQL, React, TypeScript | [Code](https://github.com/Kamil-Matusz/JobDeck) |
 | **PetroTrend** | 2026 | Fuel price tracker (ON, PB95, PB98, LPG) with a dashboard styled after a station price pylon | Spring Boot, MongoDB, React, TypeScript, Azure | [Code](https://github.com/Kamil-Matusz/PetroTrend) · [Live](https://mango-desert-058d15b03.5.azurestaticapps.net/notowania) |
 | **Stock Alert Bot** | 2026 | Low/high price targets for any stock, Telegram alert when one is hit | React, TypeScript, Supabase, GitHub Actions | [Code](https://github.com/Kamil-Matusz/stock-alert-bot) · [Live](https://kamil-matusz.github.io/stock-alert-bot/) |
 | **Asklepios** | 2024 | System supporting medical facilities, engineering thesis | .NET, Vue.js | [Code](https://github.com/Kamil-Matusz/Asklepios) |
